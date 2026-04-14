@@ -12,6 +12,12 @@ ClauseLens는 단순 요약기가 아니라
 
 그 표현이 실제로 왜 문제될 수 있는지 검토 가능한 형태로 보여주는 것을 목표로 합니다.
 
+**프로젝트 정리 글 (Velog)**  
+[![Velog](https://img.shields.io/badge/Velog-Read%20Post-20C997?logo=velog&logoColor=white)](https://velog.io/@songing/%EA%B8%B4-%EB%AC%B8%EC%84%9C-%EC%86%8D-%EC%95%A0%EB%A7%A4%ED%95%9C-%ED%91%9C%ED%98%84%EC%9D%84-%EC%B0%BE%EC%95%84%EC%A3%BC%EB%8A%94-%EC%84%9C%EB%B9%84%EC%8A%A4-ClauseLens-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+
+**프로젝트 정리 글 (LinkedIn)**  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Read%20Post-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/feed/update/urn:li:activity:7449882644563124224/)
+
 ---
 
 ## 1. 프로젝트 소개
